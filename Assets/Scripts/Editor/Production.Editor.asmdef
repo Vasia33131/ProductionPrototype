@@ -1,0 +1,22 @@
+{
+    "name": "Production.Editor",
+    "rootNamespace": "Production.Editor",
+    "references": [
+        "Production.Core",
+        "Production.Data",
+        "Production.UI",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

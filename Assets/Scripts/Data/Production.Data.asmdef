@@ -1,0 +1,16 @@
+{
+    "name": "Production.Data",
+    "rootNamespace": "Production.Data",
+    "references": [
+        "Production.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
